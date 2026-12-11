@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Крестики-нолики</string>
+
+    <!-- Главное меню -->
+    <string name="menu_title">Крестики\nи нолики</string>
+    <string name="menu_subtitle">Классическая игра 3×3</string>
+    <string name="btn_play">Играть</string>
+    <string name="btn_settings">Настройки</string>
+    <string name="btn_help">Справка и правила</string>
+    <string name="author_button">Об авторе</string>
+
+    <!-- Игровой экран -->
+    <string name="status_x_turn">Ходят крестики</string>
+    <string name="status_o_turn">Ходят нолики</string>
+    <string name="result_finished">Партия завершена</string>
+
+    <string name="score_line">X %1$d : %2$d O</string>
+    <string name="cell_x_value">X</string>
+    <string name="cell_o_value">O</string>
+
+    <string name="result_x_win">Победа крестиков!</string>
+    <string name="result_o_win">Победа ноликов!</string>
+    <string name="result_draw">Ничья!</string>
+
+    <string name="result_round_subtitle">Нажми «Ещё раз», чтобы сыграть снова</string>
+    <string name="result_draw_subtitle">Ни одна линия не собралась</string>
+
+    <string name="btn_play_again">Ещё раз</string>
+    <string name="btn_to_menu">В меню</string>
+    <string name="btn_restart">Сброс</string>
+
+    <!-- Настройки -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_first_move">Кто ходит первым</string>
+    <string name="first_move_x">Крестики</string>
+    <string name="first_move_o">Нолики</string>
+    <string name="settings_hint">Изменения применятся в следующей партии</string>
+
+    <!-- Справка -->
+    <string name="help_title">Справка и правила</string>
+    <string name="help_rules"><b>Игровое поле</b>\nИгра идёт на поле 3×3. Игроки по очереди ставят свой символ в свободную клетку.\n\n<b>Цель</b>\nСоберите три своих символа в один ряд — по горизонтали, вертикали или диагонали. Кто сделает это первым, тот и победил.\n\n<b>Ничья</b>\nЕсли все девять клеток заняты, а победителя нет, партия заканчивается ничьей.\n\n<b>Очерёдность</b>\nИгроки ходят по очереди: крестики и нолики. Кто ходит первым, выбирается в настройках (по умолчанию — крестики).\n\n<b>Счёт</b>\nСчёт ведётся по партиям: отдельно для крестиков и ноликов. Кнопка «Сброс» начинает новую партию, не меняя счёт.</string>
+
+    <!-- Экран автора -->
+    <string name="author_title">Об авторе</string>
+    <string name="author_avatar">Аватар автора</string>
+    <string name="btn_back">Назад</string>
+    <string name="author_text">Индивидуальный проект на тему «Крестики-нолики» по дисциплине «МДК.01.03. Разработка мобильных приложений». Проект подготовил студент Айдаров Эмиль Рустамович группы 404-ИС-23. Руководитель проекта Кусков Федор Витальевич.</string>
+
+    <!-- Доступность -->
+    <string name="action_back">Назад</string>
+    <string name="cell_empty">Пустая клетка</string>
+    <string name="cell_x">Крестик</string>
+    <string name="cell_o">Нолик</string>
+</resources>

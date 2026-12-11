@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <color name="titleBlack">#212121</color>
+
+    <color name="primary">#0000FF</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="secondaryButtonBg">#E0E0E0</color>
+    <color name="secondaryButtonText">#212121</color>
+
+    <color name="xColor">#FF0000</color>
+    <color name="oColor">#0000FF</color>
+
+    <color name="cellStroke">#9E9E9E</color>
+    <color name="divider">#E0E0E0</color>
+
+    <color name="winBackground">#FFF9C4</color>
+    <color name="winStroke">#FBC02D</color>
+
+    <color name="overlayScrim">#99000000</color>
+</resources>
